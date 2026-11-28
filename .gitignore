@@ -1,0 +1,19 @@
+.env
+.env.*
+!.env.example
+.venv/
+__pycache__/
+.pytest_cache/
+node_modules/
+.next/
+data/
+.vefaas/
+.DS_Store
+
+# Local classroom material and machine-specific verification records.
+/projects/Python课堂复习工作台/courses/
+/projects/Python课堂复习工作台/docs/PRD/*
+!/projects/Python课堂复习工作台/docs/PRD/说明.md
+/projects/Python课堂复习工作台/docs/evidence/阶段2-*/*.png
+/projects/Python课堂复习工作台/docs/evidence/*/verify-输出.txt
+/projects/Python课堂复习工作台/docs/evidence/*/冒烟记录.md

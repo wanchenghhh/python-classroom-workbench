@@ -1,0 +1,8 @@
+alembic==1.18.4
+fastapi==0.135.1
+httpx==0.28.1
+pydantic-settings==2.13.1
+pytest==9.0.2
+SQLAlchemy==2.0.48
+uvicorn==0.41.0
+wasmtime==51.0.0
